@@ -18,7 +18,7 @@
                 background-repeat: no-repeat;
                 background-size: contain;
                 color: #ffffff;
-                margin: 0;
+                line-height: 0;
             }
             h1 {
                 color: gold;
@@ -26,30 +26,53 @@
                 font-weight: bold;
                 -webkit-text-stroke: 2px khaki;
                 font-family: "Lobster", Courier, monospace;
-                margin: 0;
-                line-height: 0.9;
+                line-height: 0.2;
             }
             h2{
                 font-family: "Zeyada", Courier, monospace;
                 font-size: 50px;
+                line-height: 0.9;
             }
             p {
                 font-family: "Zeyada", Courier, monospace;
                 font-size: 20px;
                 font-weight: bold;
-                line-height: 0.9;
+                line-height: 0;
             }
-            .The {
+            .slightlySmaller {
                 font-size: 95px;
+            }
+            /*small animation*/
+            @keyframes FromBottom
+            {
+                from 
+                {
+                    margin: 5;
+                    line-height: 10;
+                }
+                to 
+                {
+                    margin: 0;
+                    line-height: 0;
+                }
+            }
+            .Moves{
+                margin: 5;
+                line-height: 10;
+                animation-name: FromBottom;
+                animation-duration: 1.1s;
+                
+                margin: 0;
+                line-height: 0;
             }
         </style>
     </head>
 
     <body>
         <h2>WILLIAM SLEATOR</h2>
-        <h1><span class = "The">THE</span></h1>
+        <h1><span class = "slightlySmaller">THE</span></h1>
         <h1>BOXES</h1>
-        <p>Don't open them!</p>
+        <p class = "Moves">Don't open them!</p>
         <img src="/Images/BunkerSpider.png" alt="bug2" style="width: 425px; height: auto;">
         <img src="/Images/Crawler.png" alt="bug1" style="width: 325px; height: auto;">
         <img src="/Images/Penguin.png" alt="penguin" style="width: 40px; height: auto;">
